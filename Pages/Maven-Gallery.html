@@ -1,0 +1,1239 @@
+<!-- 
+Title : MAVEN-GALLERY
+Programmer  ::  Syed Ali Mobin Uddin Mian Chishti
+very micro Ecommerse business portal Trial
+
+    Source  ::  Multiple ideas customised & encapsulate.
+    CSS     ::  mwcs
+    BS4     ::  BS4.4.1
+    JSQ     ::  jQuert-3.4.1, FW-5.12.0 
+    Aditional Script too
+    
+-->
+
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Maven Gallery</title>
+    <link rel="stylesheet" href="../Craft-final/1-main/css/bootstrap-v4.4.1.min.css">
+    <link rel="stylesheet" href="../Craft-final/1-main/css/Font Awesome all free 5.12.0.css">
+    <!-- <link rel="stylesheet" href="../Craft-final/Page-css/mwcs.css"> -->
+    <style>
+
+        * {
+    margin: 0;
+    padding: 0;
+    list-style: none;
+    /* font-family: 'Ubuntu', sans-serif; */
+    box-sizing: border-box;
+    text-decoration: none;
+}
+/* body { font-size: 13px; background:linear-gradient(35deg,blue, lightblue, indianred)no-repeat; } */
+
+
+
+/* ######################______ N A V - B A R  */
+.navbar {
+    width: 100%;
+    height: 55px;
+    display: flex;
+    position: fixed;
+    padding: 0px 1px;
+    top: 0px;
+    z-index: 9999;
+}
+.navbar .logo {
+    width: 10px;
+    height: 100%;
+    /* background: #3421C0; */
+    /* border-bottom: 1px solid #22119d; */
+}
+.navbar .logo a {
+    display: block;
+    text-align: center;
+    /* font-family: 'Montserrat Subrayada', sans-serif; */
+    /* font-size: 20px; */
+    /* color: azure; */
+    padding: 1px 0;
+}
+.navbar .nav-menu {
+    display: flex;
+    /* auto gap between social and search */
+    justify-content: space-between;
+    height: 100%;
+    width: calc(100% - 50px);
+    padding: 0 20px;
+    background: #556;
+    align-items: center;
+}
+.navbar .nav-menu .home_link a {
+    display: block;
+    color: #fff;
+    padding: 8px 15px;
+    background: #3421C0;
+    border-radius: 4px;
+}
+.nav-menu .right-info .icon-wrap {
+    display: inline-block;
+}
+.nav-menu .right-info .icon-wrap .icon {
+    /* position: relative; */
+}
+.nav-menu .right-info .icon-wrap .icon a {
+    display: block;
+    margin: 0 10px;
+    width: 35px;
+    height: 35px;
+    line-height: 27px;
+    border: 3px solid #fff;
+    text-align: center;
+    border-radius: 50px;
+    color: #22119d;
+    background-color: aqua;
+}
+.nav-menu .right-info .icon-wrap .icon a:hover {
+    background-color: rgb(226, 248, 28);
+    color: green;
+}
+/* ######################______ N A V - B A R  END'S*/
+
+
+
+
+
+/* __________________S O C I A L BUTTON'S START'S__________________ */
+.social-nav {
+    padding: 0;
+    list-style: none;
+    display: inline-block;
+    margin: 5px auto;
+}
+.social-nav li {
+    display: inline-block;
+}
+.model-7 li {
+    margin: 0 10px;
+}
+.model-7 a {
+    background: none;
+    box-shadow: 0 0 4px 3px;
+    text-shadow: 0 0 1px #333;
+    -webkit-border-radius: 100%;
+    border-radius: 100%;
+}
+.model-7 a.s1:hover {
+    background: #1606a3;
+    color: #ddd;
+}
+.model-7 a.s2:hover {
+    background: #4dc247;
+    color: #ddd;
+}
+.model-7 a.s3:hover {
+    background: #06d3ee;
+    color: #ddd;
+}
+.model-7 a.s4:hover {
+    background: #CB2026;
+    color: #ddd;
+}
+.model-7 a.s5:hover {
+    background: #e9ec0f;
+    color: #ddd;
+}
+.model-7 a.s6:hover {
+    background: #55b;
+    color: #ddd;
+}
+.model-7 .universal {
+    color: #111;
+}
+.social-nav a {
+    display: inline-block;
+    width: 38px;
+    height: 38px;
+    font-size: 20px;
+    text-decoration: none;
+    cursor: pointer;
+    text-align: center;
+    /* icon position within circle */
+    line-height: 38px;
+    position: relative;
+}
+/* __________________S O C I A L BUTTON'S  END'S__________________ */
+
+
+
+
+
+/* __________________S M A L L S I D E B A R START'S__________________ */
+
+.sidebar {
+    /* size of side bar flap */
+    width: 50px;
+    /* height of sidebar */
+    height: 100%;
+    /* sidebar fixed to page */
+    position: fixed;
+    top: 55px;
+    left: 1px;
+    /* sidebar flap color */
+    background: #251a1a;
+    /* slow collapsing and opening effect of flap */
+    transition: all 0.3s linear;
+}
+.sidebar .sidebar-menu {
+    position: relative;
+    /* gap b/w sidebar top & sidebar icon  */       
+    padding: 48PX 10px;
+}
+.sidebar ul li a {
+    /* size & font of sidebar icons */
+    font-size: 15px;
+    
+    display: block;
+    white-space: nowrap;
+    /* positioning of icons from borders of sidebar */
+    padding: 10px 5px;
+    color: aqua;
+}
+/* Hiding the icon text while small sidebar */
+.sidebar ul li a span.list {
+    display: none;
+}
+/* __________________S M A L L S I D E B A R END'S__________________ */
+
+
+
+
+
+/* __________________S I D E B A R  HOVER START'S__________________ */
+.sidebar ul li a:hover {
+    text-decoration: none;
+    background: #e9ec0f;
+    color: #111;
+}
+.sidebar ul li a .icon {
+    /* Distance between icon and text */
+    margin-right: 15px;
+}
+.sidebar ul li a.active {
+    background: lightslategray;
+    color: #fff;
+}
+/* __________________S I D E B A R  HOVER START'S__________________ */
+
+
+
+
+
+/* __________________T O G G L E  -  B U T T O N  START'S__________________ */
+
+/* POSITIONING-----Toggler outer circle(white) Adjustement */
+.sidebar .toggler {
+    position: absolute;
+    /* Distance from the TOP of sidebar */
+    top: 2px;
+    /* Adjusting white-bg width of toggle button left right position on page */
+    right: -23px;
+    /* white-bg width of toggler  */
+    width: 45px;
+    /* white-bg height of toggler */
+    height: 45px;
+    background: #111;
+    /* adjust curves at edges */
+    border-radius: 50%;
+    /* change the errow cursor to fingure point */
+    cursor: pointer;
+
+}
+/* POSITIONING */
+.sidebar .tog-icon,
+.sidebar .toggler .arrow {
+    position: absolute;
+    /* toggler-arrow distance from top of sidebar */
+    top: 50%;
+    /* toggler-arrow distance from left of sidebar */
+    left: 50%;
+    transform: translate(-50%, -50%);
+}
+/* POSITIONING-------Toggler inner circle(Blue) Adjustement */
+.sidebar .tog-icon {
+    width: 40px;
+    height: 40px;
+    background: linear-gradient(34deg, green, white, orange);
+    border-radius: 50%;
+}
+/* Toggler icon beautification */
+.sidebar .toggler .arrow {
+    color: #1606a3;
+    /* toggle icon size */
+    font-size: 15px;
+}
+/* Default display toggle icon */
+.sidebar .toggler .fa-hand-point-left {
+    display: none;
+}
+/* __________________T O G G L E  -  B U T T O N  END'S__________________ */
+
+
+/* __________________Main page collapsing, text-shrinking, __________________ */
+/* collapsing the flap */
+.wrapper.active .sidebar {
+    width: 155px;
+}
+/* Displaying the right toggler icon on collapsed*/
+.wrapper.active .toggler .fa-hand-point-left {
+    display: block;
+}
+/* Hide the left toggler button when collaopse */
+.wrapper.active .toggler .fa-hand-point-right {
+    display: none;
+}
+/* Hide Text of the icon when collapsed */
+.wrapper.active .sidebar ul li a .list {
+    display: inline-block;
+}
+/* __________________Main page collapsing, text-shrinking, __________________ */
+
+
+/* __________________M A I N   -  B O D Y  START'S__________________ */
+
+.wrapper.active .main-body .main-content {
+    width: calc(100% - 150px);/*W AdSjudting text according to available space */
+    margin-left: 150px;/*OPEN SLIDE MOVES THE MAIN TEXT TO THE RIGHT*/
+    
+}
+.main-body .main-content {
+    /*main screen responsive */
+    width: calc(100% - 80px);
+    /*distance b/w text and sidebar */
+    margin-left: 50px;
+    /*Fixed Distance from top of page */
+    margin-top: 60px;
+    transition: all 0.3s linear;
+    /*Adjusting distance from top and left */
+    padding: 30px 25px;
+}
+/* __________________M A I N   -  B O D Y  ENDS'S__________________ */
+
+
+
+
+
+
+    
+
+/* ==================== */
+/* GALLERY PAGE ENDS */
+/* ==================== */
+.gallery-col .details {
+    padding-right: 5px;
+
+}
+.gallery{
+    padding-left: 3px;
+    padding-right: 0px;
+}
+    .card-title p {
+        color: #1606a3;
+        font-style: italic;
+        margin-left: 450px;
+    }
+    .card-footer {
+        display: flex;
+    }
+    .card-footer #foot-btn {
+        width: 140px;
+        padding: 3px;
+        margin: 3px 3px 0px 8px;
+    }
+    /* Advertisement */
+    .advimg {
+        opacity: 0.7;
+        max-width: 100%;
+        height: 30px;
+    }
+    /* image gallery collum */
+    .scroll {
+        /* position: relative; */
+        max-height: 350px;
+        overflow-y: auto;
+    }
+    /* Image effect on galery  */
+    .foto {
+        /* margin-left: 5px; */
+        margin-top: 1px;
+        border-radius: 5px;
+        padding: 10px;
+        border: seagreen solid;
+        box-shadow: 0 4px 8px 0 rgba(0, 0, 0, 0.2), 0 6px 20px 0 rgba(0, 0, 0, 0.19);
+        overflow: hidden;
+        position: relative;
+        /* margin-bottom: 20px;     */
+    }
+    .img_box .hover {
+        width: 100%;
+        height: 100px;
+        border: 1px solid transparent;
+        transition: 1s;
+    }
+    .img_box:hover .imgtxt {
+        opacity: 1;
+        bottom: 10;
+        transition: 1s;
+    }
+    .img_box:hover .hover {
+        transform: scale(1.3);
+        transition: 1s;
+    }
+    .img_box:hover .img-box2 {
+        opacity: 1;
+        top: 0px;
+        transition: 1s;
+    }
+    /* .img-box2 {    -border: 1px solid yellow;    position: absolute;    top: -20px; opacity: 0; bottom: 50px; color: red;    padding: 5px;}
+        .img-box2 h3 {    text-align: center;    margin-top: px;    color: #111;}
+        .img-box2 h6 {    text-align: center;    color: darkblue;} */
+    /* Higligiting strip behind button */
+    .imgtxt {
+        position: absolute;
+        /* -border: 1px solid rgb(255, 230, 0); */
+        /* -margin-top: -80px; */
+        padding-top: 5px;
+        width: 100%;
+        height: 60px;
+        opacity: 0;
+        bottom: 1px;
+        /* background-color: rgba(17, 151, 184, 0.068); */
+    }
+    /* button on image */
+    .imgtxt .switch {
+        border: 1px solid transparent;
+        /* padding:10px 20px ; */
+        font-size: 12px;
+        text-align: center;
+        border-radius: 10%;
+        width: 50px;
+        height: 20px;
+        background-color: blue;
+        color: rgb(247, 230, 4);
+    }
+    .switch:hover {
+        background: transparent !important;
+        color: #111 !important;
+        font-weight: bold;
+        border: 3px solid rgb(82, 80, 80) !important;
+    }
+    .modal {
+        margin-top: 60px;
+    }
+    .modal-content {
+        background: linear-gradient(34deg, blue, aqua, grey);
+    }
+    .up-form {
+        background-color: teal;
+    }
+    .btn {
+        padding: 3px;
+        margin: 2px 2px 0px 8px;
+    }
+    .card-title {
+        display: flex;
+    }
+/* ==================== */
+/* GALLERY PAGE ENDS */
+/* ==================== */
+
+
+
+
+
+
+
+
+
+/* ==================== */
+/* HOME PAGE STARTS */
+/* ==================== */
+    .main-body .main-content .item-wrap {
+        display: block;
+        margin: 5px;
+        /* margin-bottom: 42px; */
+    }
+    .main-content .item-wrap .item {
+        margin: 5px;
+    }
+/* ================== */
+/* HOME PAGE ENDS */
+/* ================== */
+
+    * {
+    margin: 0;
+    padding: 0;
+    list-style: none;
+    /* font-family: 'Ubuntu', sans-serif; */
+    box-sizing: border-box;
+    text-decoration: none;
+}
+/* body { font-size: 13px; background:linear-gradient(35deg,blue, lightblue, indianred)no-repeat; } */
+
+
+
+/* ######################______ N A V - B A R  */
+.navbar {
+    width: 100%;
+    height: 55px;
+    display: flex;
+    position: fixed;
+    padding: 0px 1px;
+    top: 0px;
+    z-index: 9999;
+}
+.navbar .logo {
+    width: 10px;
+    height: 100%;
+    /* background: #3421C0; */
+    /* border-bottom: 1px solid #22119d; */
+}
+.navbar .logo a {
+    display: block;
+    text-align: center;
+    /* font-family: 'Montserrat Subrayada', sans-serif; */
+    /* font-size: 20px; */
+    /* color: azure; */
+    padding: 1px 0;
+}
+.navbar .nav-menu {
+    display: flex;
+    /* auto gap between social and search */
+    justify-content: space-between;
+    height: 100%;
+    width: calc(100% - 50px);
+    padding: 0 20px;
+    background: #556;
+    align-items: center;
+}
+.navbar .nav-menu .home_link a {
+    display: block;
+    color: #fff;
+    padding: 8px 15px;
+    background: #3421C0;
+    border-radius: 4px;
+}
+.nav-menu .right-info .icon-wrap {
+    display: inline-block;
+}
+.nav-menu .right-info .icon-wrap .icon {
+    /* position: relative; */
+}
+.nav-menu .right-info .icon-wrap .icon a {
+    display: block;
+    margin: 0 10px;
+    width: 35px;
+    height: 35px;
+    line-height: 27px;
+    border: 3px solid #fff;
+    text-align: center;
+    border-radius: 50px;
+    color: #22119d;
+    background-color: aqua;
+}
+.nav-menu .right-info .icon-wrap .icon a:hover {
+    background-color: rgb(226, 248, 28);
+    color: green;
+}
+/* ######################______ N A V - B A R  END'S*/
+
+
+
+
+
+/* __________________S O C I A L BUTTON'S START'S__________________ */
+.social-nav {
+    padding: 0;
+    list-style: none;
+    display: inline-block;
+    margin: 5px auto;
+}
+.social-nav li {
+    display: inline-block;
+}
+.model-7 li {
+    margin: 0 10px;
+}
+.model-7 a {
+    background: none;
+    box-shadow: 0 0 4px 3px;
+    text-shadow: 0 0 1px #333;
+    -webkit-border-radius: 100%;
+    border-radius: 100%;
+}
+.model-7 a.s1:hover {
+    background: #1606a3;
+    color: #ddd;
+}
+.model-7 a.s2:hover {
+    background: #4dc247;
+    color: #ddd;
+}
+.model-7 a.s3:hover {
+    background: #06d3ee;
+    color: #ddd;
+}
+.model-7 a.s4:hover {
+    background: #CB2026;
+    color: #ddd;
+}
+.model-7 a.s5:hover {
+    background: #e9ec0f;
+    color: #ddd;
+}
+.model-7 a.s6:hover {
+    background: #55b;
+    color: #ddd;
+}
+.model-7 .universal {
+    color: #111;
+}
+.social-nav a {
+    display: inline-block;
+    width: 38px;
+    height: 38px;
+    font-size: 20px;
+    text-decoration: none;
+    cursor: pointer;
+    text-align: center;
+    /* icon position within circle */
+    line-height: 38px;
+    position: relative;
+}
+/* __________________S O C I A L BUTTON'S  END'S__________________ */
+
+
+
+
+
+/* __________________S M A L L S I D E B A R START'S__________________ */
+
+.sidebar {
+    /* size of side bar flap */
+    width: 50px;
+    /* height of sidebar */
+    height: 100%;
+    /* sidebar fixed to page */
+    position: fixed;
+    top: 55px;
+    left: 1px;
+    /* sidebar flap color */
+    background: #251a1a;
+    /* slow collapsing and opening effect of flap */
+    transition: all 0.3s linear;
+}
+.sidebar .sidebar-menu {
+    position: relative;
+    /* gap b/w sidebar top & sidebar icon  */       
+    padding: 48PX 10px;
+}
+.sidebar ul li a {
+    /* size & font of sidebar icons */
+    font-size: 15px;
+    
+    display: block;
+    white-space: nowrap;
+    /* positioning of icons from borders of sidebar */
+    padding: 10px 5px;
+    color: aqua;
+}
+/* Hiding the icon text while small sidebar */
+.sidebar ul li a span.list {
+    display: none;
+}
+/* __________________S M A L L S I D E B A R END'S__________________ */
+
+
+
+
+
+/* __________________S I D E B A R  HOVER START'S__________________ */
+.sidebar ul li a:hover {
+    text-decoration: none;
+    background: #e9ec0f;
+    color: #111;
+}
+.sidebar ul li a .icon {
+    /* Distance between icon and text */
+    margin-right: 15px;
+}
+.sidebar ul li a.active {
+    background: lightslategray;
+    color: #fff;
+}
+/* __________________S I D E B A R  HOVER START'S__________________ */
+
+
+
+
+
+/* __________________T O G G L E  -  B U T T O N  START'S__________________ */
+
+/* POSITIONING-----Toggler outer circle(white) Adjustement */
+.sidebar .toggler {
+    position: absolute;
+    /* Distance from the TOP of sidebar */
+    top: 2px;
+    /* Adjusting white-bg width of toggle button left right position on page */
+    right: -23px;
+    /* white-bg width of toggler  */
+    width: 45px;
+    /* white-bg height of toggler */
+    height: 45px;
+    background: #111;
+    /* adjust curves at edges */
+    border-radius: 50%;
+    /* change the errow cursor to fingure point */
+    cursor: pointer;
+
+}
+/* POSITIONING */
+.sidebar .tog-icon,
+.sidebar .toggler .arrow {
+    position: absolute;
+    /* toggler-arrow distance from top of sidebar */
+    top: 50%;
+    /* toggler-arrow distance from left of sidebar */
+    left: 50%;
+    transform: translate(-50%, -50%);
+}
+/* POSITIONING-------Toggler inner circle(Blue) Adjustement */
+.sidebar .tog-icon {
+    width: 40px;
+    height: 40px;
+    background: linear-gradient(34deg, green, white, orange);
+    border-radius: 50%;
+}
+/* Toggler icon beautification */
+.sidebar .toggler .arrow {
+    color: #1606a3;
+    /* toggle icon size */
+    font-size: 15px;
+}
+/* Default display toggle icon */
+.sidebar .toggler .fa-hand-point-left {
+    display: none;
+}
+/* __________________T O G G L E  -  B U T T O N  END'S__________________ */
+
+
+/* __________________Main page collapsing, text-shrinking, __________________ */
+/* collapsing the flap */
+.wrapper.active .sidebar {
+    width: 155px;
+}
+/* Displaying the right toggler icon on collapsed*/
+.wrapper.active .toggler .fa-hand-point-left {
+    display: block;
+}
+/* Hide the left toggler button when collaopse */
+.wrapper.active .toggler .fa-hand-point-right {
+    display: none;
+}
+/* Hide Text of the icon when collapsed */
+.wrapper.active .sidebar ul li a .list {
+    display: inline-block;
+}
+/* __________________Main page collapsing, text-shrinking, __________________ */
+
+
+/* __________________M A I N   -  B O D Y  START'S__________________ */
+
+.wrapper.active .main-body .main-content {
+    width: calc(100% - 150px);/*W AdSjudting text according to available space */
+    margin-left: 150px;/*OPEN SLIDE MOVES THE MAIN TEXT TO THE RIGHT*/
+    
+}
+.main-body .main-content {
+    /*main screen responsive */
+    width: calc(100% - 80px);
+    /*distance b/w text and sidebar */
+    margin-left: 50px;
+    /*Fixed Distance from top of page */
+    margin-top: 60px;
+    transition: all 0.3s linear;
+    /*Adjusting distance from top and left */
+    padding: 30px 25px;
+}
+/* __________________M A I N   -  B O D Y  ENDS'S__________________ */
+
+
+
+
+
+
+    
+
+/* ==================== */
+/* GALLERY PAGE ENDS */
+/* ==================== */
+.gallery-col .details {
+    padding-right: 5px;
+
+}
+.gallery{
+    padding-left: 3px;
+    padding-right: 0px;
+}
+    .card-title p {
+        color: #1606a3;
+        font-style: italic;
+        margin-left: 450px;
+    }
+    .card-footer {
+        display: flex;
+    }
+    .card-footer #foot-btn {
+        width: 140px;
+        padding: 3px;
+        margin: 3px 3px 0px 8px;
+    }
+    /* Advertisement */
+    .advimg {
+        opacity: 0.7;
+        max-width: 100%;
+        height: 30px;
+    }
+    /* image gallery collum */
+    .scroll {
+        /* position: relative; */
+        max-height: 350px;
+        overflow-y: auto;
+    }
+    /* Image effect on galery  */
+    .foto {
+        /* margin-left: 5px; */
+        margin-top: 1px;
+        border-radius: 5px;
+        padding: 10px;
+        border: seagreen solid;
+        box-shadow: 0 4px 8px 0 rgba(0, 0, 0, 0.2), 0 6px 20px 0 rgba(0, 0, 0, 0.19);
+        overflow: hidden;
+        position: relative;
+        /* margin-bottom: 20px;     */
+    }
+    .img_box .hover {
+        width: 100%;
+        height: 100px;
+        border: 1px solid transparent;
+        transition: 1s;
+    }
+    .img_box:hover .imgtxt {
+        opacity: 1;
+        bottom: 10;
+        transition: 1s;
+    }
+    .img_box:hover .hover {
+        transform: scale(1.3);
+        transition: 1s;
+    }
+    .img_box:hover .img-box2 {
+        opacity: 1;
+        top: 0px;
+        transition: 1s;
+    }
+    /* .img-box2 {    -border: 1px solid yellow;    position: absolute;    top: -20px; opacity: 0; bottom: 50px; color: red;    padding: 5px;}
+        .img-box2 h3 {    text-align: center;    margin-top: px;    color: #111;}
+        .img-box2 h6 {    text-align: center;    color: darkblue;} */
+    /* Higligiting strip behind button */
+    .imgtxt {
+        position: absolute;
+        /* -border: 1px solid rgb(255, 230, 0); */
+        /* -margin-top: -80px; */
+        padding-top: 5px;
+        width: 100%;
+        height: 60px;
+        opacity: 0;
+        bottom: 1px;
+        /* background-color: rgba(17, 151, 184, 0.068); */
+    }
+    /* button on image */
+    .imgtxt .switch {
+        border: 1px solid transparent;
+        /* padding:10px 20px ; */
+        font-size: 12px;
+        text-align: center;
+        border-radius: 10%;
+        width: 50px;
+        height: 20px;
+        background-color: blue;
+        color: rgb(247, 230, 4);
+    }
+    .switch:hover {
+        background: transparent !important;
+        color: #111 !important;
+        font-weight: bold;
+        border: 3px solid rgb(82, 80, 80) !important;
+    }
+    .modal {
+        margin-top: 60px;
+    }
+    .modal-content {
+        background: linear-gradient(34deg, blue, aqua, grey);
+    }
+    .up-form {
+        background-color: teal;
+    }
+    .btn {
+        padding: 3px;
+        margin: 2px 2px 0px 8px;
+    }
+    .card-title {
+        display: flex;
+    }
+/* ==================== */
+/* GALLERY PAGE ENDS */
+/* ==================== */
+
+
+
+
+
+
+
+
+
+/* ==================== */
+/* HOME PAGE STARTS */
+/* ==================== */
+    .main-body .main-content .item-wrap {
+        display: block;
+        margin: 5px;
+        /* margin-bottom: 42px; */
+    }
+    .main-content .item-wrap .item {
+        margin: 5px;
+    }
+/* ================== */
+/* HOME PAGE ENDS */
+/* ================== */
+</style>
+
+</head>
+
+<body>
+    <div class="wrapper">
+
+    <!-- ============================================================== -->
+    <!-- Navigation Bar -->
+    <!-- ============================================================== -->
+     <div class="navbar ">
+        <div class="logo"> <a href="#"><img src="../image/MW.png" height="54a" width="50" alt=""></a> </div>
+
+        <div class="nav-menu">
+
+           <div class="social">
+             <ul class="social-nav model-7">
+              <li><a class="universal s1" href="#"><i class="fa fa-home  fa-1x"></i></a></li>
+              <li><a class="universal s2" href="#"><i class="fas fa-file-invoice"></i></a></li>
+              <li><a class="universal s3" href="#"><i class="fa fa-book  fa-1x"></i></a></li>
+              <li><a class="universal s4" href="#"><i class="fab fa-stack-exchange"></i></a></li>
+              <li><a class="universal s5" href="#"><i class="fas fa-camera"></i></a></li>
+              <LI><a class="universal s6" href="#"><i class="fas fa-warehouse"></i></a>
+             </ul><br/>
+           </div>
+
+            <div class="right-info">
+                <div class="icon-wrap">
+                    <div class="icon">
+                        <a href="#"> <i class="fa fa-search"></i> </a>
+                    </div>
+                </div>
+                <div class="icon-wrap">
+                    <div class="icon">
+                        <a href="#"> <i class="fa fa-bell"></i> </a>
+                    </div>
+                </div>
+                <div class="icon-wrap">
+                    <div class="icon">
+                        <a href="#"> <i class="fas fa-user"></i> </a>
+                    </div>
+                </div>
+            </div>
+
+        </div>
+     </div>
+
+        <div class="main-body">
+
+            <!-- ============================================================== -->
+            <!-- Sidebar -->
+            <!-- ============================================================== -->
+            <div class="sidebar">
+                <div class="sidebar-menu">
+                    <!-- ============================================================== -->
+                    <!-- Sidebar menu List -->
+                    <!-- ============================================================== -->
+                    <ul>
+                    <li>
+                        <a href="Maven-Home.html">
+                        <span class="icon">
+                            <i class="fas fa-border-all"></i></span>
+                        <span class="list">Center Page</span>
+                        </a>
+                    </li>
+                    <li>
+                        <a href="Maven-Gallery.html" class="active">
+                        <span class="icon"><i class="fas fa-image    "></i></span>
+                        <span class="list">Gallery</span>
+                        </a>
+                    </li>
+                    <li>
+                        <a href="Maven-Table.html">
+                        <span class="icon"><i class="fas fa-address-book"></i></span>
+                        <span class="list">tABLE</span>
+                        </a>
+                    </li>
+                    <li>
+                        <a href="Maven-form.html" >
+                            <span class="icon"><i class="fas fa-address-book"></i></span>
+                            <span class="list">FORM</span>
+                        </a>
+                    </li>
+                    <li>
+                        <a href="#">
+                        <span class="icon"><i class="fas fa-address-card"></i></span>
+                        <span class="list">About</span>
+                        </a>
+                    </li>
+                    <li>
+                        <a href="#">
+                        <span class="icon"><i class="fab fa-blogger"></i></span>
+                        <span class="list">Blogs</span>
+                        </a>
+                    </li>
+                    <li>
+                        <a href="#">
+                        <span class="icon"><i class="fas fa-map-marked-alt"></i></span>
+                        <span class="list">Maps</span>
+                        </a>
+                    </li>
+                    </ul>
+                    <!-- ============================================================== -->
+                    <!-- Toggle Button On Sidebar -->
+                    <!-- ============================================================== -->
+                    <div class="toggler">
+                        <div class="tog-icon">
+                            <span class="arrow">
+                                <i class="fas fa-hand-point-left"></i>
+                                <i class="fas fa-hand-point-right"></i>
+                            </span>
+                        </div>
+                    </div>
+
+                </div>
+            </div>
+
+            <!-- ============================================================== -->
+            <!-- MAIN PAGE -->
+            <!-- ============================================================== -->
+            <div class="main-content">
+
+
+                <div class="row gallery-col">
+                    <!-- PRODUCT DETAILS SECTION -->
+                    <div class="col-sm-3 ">
+                        <div class="card details">
+                        <div class="card-body">
+                        <div class="card-title">  <h5>DETAILS</h5>  </div>
+                        <hr class="mt-1 mb-3">
+                        <ul>
+                            <li><label for="pro-code">Code :</label></li>
+                            <li><label for="pro-dim">Dimentions :</label></li>
+                            <li><label for="pro-qty">Quantity :</label></li>
+                            <li><label for="pro-price">Price :</label></li>
+                        </ul>  
+                        </div>
+                        </div>
+
+                        <div class="card adv">
+                            <marquee behavior="scroll" direction="left">
+                            <img class="hover" src="../image/adv/add1.jpg"></marquee>
+                        </div>
+                    </div>
+                    
+                    <!-- GALLERY SECTION -->
+                    <div class="col-sm-9 gallery">
+                        <div class="card">
+                            <div class="card-body">
+                                <div class="card-title "> <h5>GALLERY FRAME</h5>  </div>
+                                <hr class=" mb-1">
+                                <div class="row main  scroll text-center text-lg-left">
+
+                                    <div class="col-sm-2">
+                                        <div class="img-box1">
+                                            <img class="hover" src="../image/MW.png">
+                                            <div class="img-box3 text-center">
+                                                <button class="switch">View More</button>
+                                            </div>
+                                        </div>
+                                    </div>
+                                    
+                                    
+                                    <div class="col-sm-2">
+
+                                        <div class="img-box1"   >
+                                            <img class="hover" src="../image/MW.png">
+                                            <!-- <div class="img-box2">
+                                                <h3 >#M06H-164W</h3>
+                                                <h6>Teak-Sumarian</h6>
+                                                <h6>&#8377;1000 - &#8377;19000 <br>
+                                                Price Varies on size, Polish, Fabric and Glass</h6>
+                                            </div> -->
+                                            <div class="img-box3 text-center">
+                                                <button class="switch">View More</button>
+                                            </div>
+                                        </div>
+                                    </div>                                 
+                                    <div class="col-sm-2">
+                                        <div class="img-box1">
+                                            <img class="hover" src="../image/MW.png">
+                                        </div>
+                                    </div>
+                                    <div class="col-sm-2">
+                                        <div class="img-box1">
+                                            <img class="hover" src="../image/MW.png">
+                                        </div>
+                                    </div>
+                                    <div class="col-sm-2">
+                                        <div class="img-box1">
+                                            <img class="hover" src="../image/MW.png">
+                                        </div>
+                                    </div>
+                                    <div class="col-sm-2">
+                                        <div class="img-box1">
+                                            <img class="hover" src="../image/MW.png">
+                                        </div>
+                                    </div>
+                                    <div class="col-sm-2">
+                                        <div class="img-box1">
+                                            <img class="hover" src="../image/MW.png">
+                                        </div>
+                                    </div>
+                                    <div class="col-sm-2">
+                                        <div class="img-box1">
+                                            <img class="hover" src="../image/MW.png">
+                                        </div>
+                                    </div>
+                                    <div class="col-sm-2">
+                                        <div class="img-box1">
+                                            <img class="hover" src="../image/MW.png">
+                                        </div>
+                                    </div>
+                                    <div class="col-sm-2">
+                                        <div class="img-box1">
+                                            <img class="hover" src="../image/MW.png">
+                                        </div>
+                                    </div>
+                                    <div class="col-sm-2">
+                                        <div class="img-box1">
+                                            <img class="hover" src="../image/MW.png">
+                                        </div>
+                                    </div>
+                                    <div class="col-sm-2">
+                                        <div class="img-box1">
+                                            <img class="hover" src="../image/MW.png">
+                                        </div>
+                                    </div>
+                                    <div class="col-sm-2">
+                                        <div class="img-box1">
+                                            <img class="hover" src="../image/MW.png">
+                                        </div>
+                                    </div>
+                                    <div class="col-sm-2">
+                                        <div class="img-box1">
+                                            <img class="hover" src="../image/MW.png">
+                                        </div>
+                                    </div>
+                                    <div class="col-sm-2">
+                                        <div class="img-box1">
+                                            <img class="hover" src="../image/MW.png">
+                                        </div>
+                                    </div>
+                                    <div class="col-sm-2">
+                                        <div class="img-box1">
+                                            <img class="hover" src="../image/MW.png">
+                                        </div>
+                                    </div>
+                                    <div class="col-sm-2">
+                                        <div class="img-box1">
+                                            <img class="hover" src="../image/MW.png">
+                                        </div>
+                                    </div>
+                                    <div class="col-sm-2">
+                                        <div class="img-box1">
+                                            <img class="hover" src="../image/MW.png">
+                                        </div>
+                                    </div>
+                                    <div class="col-sm-2">
+                                        <div class="img-box1">
+                                            <img class="hover" src="../image/MW.png">
+                                        </div>
+                                    </div>
+                                    <div class="col-sm-2">
+                                        <div class="img-box1">
+                                            <img class="hover" src="../image/MW.png">
+                                        </div>
+                                    </div>
+                                    <div class="col-sm-2">
+                                        <div class="img-box1">
+                                            <img class="hover" src="../image/MW.png">
+                                        </div>
+                                    </div>
+                                    <div class="col-sm-2">
+                                        <div class="img-box1">
+                                            <img class="hover" src="../image/MW.png">
+                                        </div>
+                                    </div>
+                                    <div class="col-sm-2">
+                                        <div class="img-box1">
+                                            <img class="hover" src="../image/MW.png">
+                                        </div>
+                                    </div>
+                                    <div class="col-sm-2">
+                                        <div class="img-box1">
+                                            <img class="hover" src="../image/MW.png">
+                                        </div>
+                                    </div>
+
+
+
+                                   
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    
+
+                </div>
+            </div>            
+        </div>
+    </div>
+
+    <script src="../Craft-final/Additional/stock-js/jQuery min- v3.4.1.js"></script>
+    <script src="../Craft-final/Additional/stock-js/popper.js@1.16.0.js"></script>
+    <script src="../Craft-final/1-main/js/Font Awesome all free 5.12.0.js"></script>
+    
+    <script>
+        $('#zero_config').DataTable();
+    </script>
+    <script>
+        $(document).ready(function () {
+            $(".toggler").click(function () {
+                $(".wrapper").toggleClass("active")
+            })
+        });
+    </script>
+</body>
+</html>
+
+

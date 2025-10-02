@@ -1,0 +1,282 @@
+<!-- 
+Title : MAVEN-HOME
+Programmer  ::  Syed Ali Mobin Uddin Mian Chishti
+very micro Ecommerse business portal Trial
+
+    Source  ::  Multiple ideas customised & encapsulate.
+    CSS     ::  mwcs
+    BS4     ::  BS4.4.1
+    JSQ     ::  jQuert-3.4.1, FW-5.12.0 
+    Aditional Script too
+    
+-->
+
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+	<meta charset="UTF-8">
+	<title>Final frame</title>
+    <link rel="stylesheet" href="../Craft-final/1-main/css/bootstrap-v4.4.1.min.css">
+    <link rel="stylesheet" href="../Craft-final/1-main/css/Font Awesome all free 5.12.0.css">
+    <link rel="stylesheet" href="../Craft-final/Page-css/mwcs.css">
+	<link rel="stylesheet" href="../Craft-final/Page-css/invoice.css">
+	<!-- <link rel="stylesheet" href="../Craft-final/Additional/stock-css/flat-icons.css"> -->
+	<!-- <link rel="stylesheet" href="../Craft-final/Additional/stock-css/lightbox-simple-woo.css"> -->
+	<!-- <script src="../Craft-final/Additional/stock-js/lightbox-simple-woo-min.js"></script> -->
+    <script src="../Craft-final/Additional/stock-js/jQuery min- v3.4.1.js"></script>
+    <script src="../Craft-final/1-main/js/Font Awesome all free 5.12.0.js"></script>
+    <script src="../Craft-final/1-main/js/bootstrap.bundle.min.v4.4.1.js"></script>
+	<script src="../Craft-final/Additional/stock-js/sidebar-flap.js"></script>
+</head>
+<body>
+
+<div class="wrapper">
+	<!-- ============================================================== -->
+	<!-- Navigation Bar -->
+	<!-- ============================================================== -->
+	<div class="navbar ">
+		<div class="logo"> <a href="#"><img src="../image/MW.png" height="54a" width="50" alt=""></a> </div>
+
+		<div class="nav-menu">
+
+			<div class="social">
+				<ul class="social-nav model-7">
+					<li><a class="universal s1" href="#"><i class="flaticon-sofa"></i></a></li>
+					<li><a class="universal s2" href="#"><i class="fas fa-chair"></i></a></li>
+					<li><a class="universal s3" href="#"><i class="fa fa-table"></i></a></li>
+					<li><a class="universal s4" href="#"><i class="fa fa-bed"></i></a></li>
+					<li><a class="universal s5" href="#"><i class="fas fa-camera"></i></a></li>
+					<LI><a class="universal s6" href="#"><i class="fas fa-warehouse"></i></a>
+				</ul>
+				<br />
+			</div>
+
+			<div class="right-info">
+				<div class="icon-wrap">
+					<div class="icon">
+						<a href="#"> <i class="fa fa-search"></i> </a>
+					</div>
+				</div>
+				<div class="icon-wrap">
+					<div class="icon">
+						<a href="#"> <i class="fa fa-bell"></i> </a>
+					</div>
+				</div>
+				<div class="icon-wrap">
+					<div class="icon">
+						<a href="#"> <i class="fas fa-user"></i> </a>
+					</div>
+				</div>
+			</div>
+
+		</div>
+	</div>
+	<!-- ============================================================== -->
+	<!-- Main Body containing Sidebar & Main Content -->
+	<!-- ============================================================== -->
+	
+	
+	<div class="main-body">
+	
+		<!-- ============================================================== -->
+		<!-- Sidebar -->
+		<!-- ============================================================== -->
+		<div class="sidebar">
+	        <div class="sidebar-menu">
+	        	<!-- ============================================================== -->
+	        	<!-- Sidebar menu List -->
+	        	<!-- ============================================================== -->
+	        	<ul>
+		          <li>
+		            <a href="Maven-Home.html" class="active">
+		              <span class="icon">
+		              	<i class="fas fa-border-all"></i></span>
+		              <span class="list">Center Page</span>
+		            </a>
+		          </li>
+		          <li>
+		            <a href="Maven-Gallery.html" >
+		              <span class="icon"><i class="fas fa-image    "></i></span>
+		              <span class="list">Gallery</span>
+		            </a>
+		          </li>
+		          <li>
+		            <a href="Maven-Table.html">
+		              <span class="icon"><i class="fas fa-address-book"></i></span>
+		              <span class="list">Orders</span>
+		            </a>
+		          </li>
+		          <li>
+		            <a href="Maven-form.html">
+		              <span class="icon"><i class="fas fa-address-card"></i></span>
+		              <span class="list">Data Form</span>
+		            </a>
+		          </li>
+		          <li>
+		            <a href="#">
+		              <span class="icon"><i class="fab fa-blogger"></i></span>
+		              <span class="list">Blogs</span>
+		            </a>
+		          </li>
+		          <li>
+		            <a href="#">
+		              <span class="icon"><i class="fas fa-map-marked-alt"></i></span>
+		              <span class="list">Maps</span>
+		            </a>
+		          </li>
+		        </ul>
+				<!-- ============================================================== -->
+				<!-- Toggle Button On Sidebar -->
+				<!-- ============================================================== -->
+		        <div class="toggler">
+			        <div class="tog-icon">
+			            <span class="arrow">
+							<i class="fas fa-hand-point-left"></i>
+							<i class="fas fa-hand-point-right"></i>
+			            </span>
+			        </div>
+			    </div>
+
+	        </div>
+	    </div>
+
+
+		<!-- ============================================================== -->
+		<!-- Main Content -->
+		<!-- ============================================================== -->
+	    <div class="main-content">
+	    	    <!-- INVOICE section of the page  -->
+				<article class="invoicebody">
+	    	    	<!-- customer info -->
+	    	    	<div class="left_info">
+	    	    		<input type="text" class="clientDetails" id="company_name" placeholder="M/S"><br>
+	    	    		<input type="text" class="clientDetails" id="cust_name" placeholder="Client Name"><br>
+	    	    		<input type="text" class="clientDetails" id="ad1" placeholder="Address 1"><br>
+	    	    		<input type="text" class="clientDetails" id="ad2" placeholder="Address 1"><br>
+	    	    		<input type="text" class="clientDetails" id="contact" placeholder="Contact No"><br>
+	    	    		<input type="text" class="clientDetails" id="email" placeholder="Email">
+	    	    	</div>
+	    	    	<!-- invoice number and date -->
+	    	    	<table class="meta" id="top_data_table">
+	    	    		<tbody>
+	    	    			<tr class="" id="invoice_number_row">
+	    	    				<th class="bold"><span class="invoice" id="invoice">Invoice&nbsp;#</span></th>
+	    	    				<td id="time"></td>
+	    	    			</tr>
+	    	    			<tr id="daterow">
+	    	    				<th class="bold"><span class="date" id="date">Date</span></th>
+	    	    				<td><span contenteditable=""><input type="date" id="theDate"></span></td>
+	    	    			</tr>
+	    	    			<tr class="" id="total_block">
+	    	    				<th class="bold"><span class="amount" id="amount">Ammout</span></th>
+	    	    				<td><span id="prefix">&#8377;</span><span></span></td>
+	    	    			</tr>
+	    	    		</tbody>
+	    	    	</table>
+	    	    	<div class="min_height">
+	    	    		<!-- Items and price -->
+	    	    		<!-- JS update inventory cells -->
+	    	    		<table class="inventory">
+	    	    			<thead>
+	    	    				<tr>
+	    	    					<th class="bold">
+	    	    						<span class="item" id="item">Item</span>
+	    	    					</th>
+	    	    					<th class="bold">
+	    	    						<span class="description" id="description">Description</span>
+	    	    					</th>
+	    	    					<th class="bold">
+	    	    						<span class="rate" id="rate">Rate</span>
+	    	    					</th>
+	    	    					<th class="bold">
+	    	    						<span class="quantity" id="quantity">Quantity</span>
+	    	    					</th>
+	    	    					<th class="bold">
+	    	    						<span class="price" id="price">Price</span>
+	    	    					</th>
+	    	    				</tr>
+	    	    			</thead>
+	    	    			<tbody>
+	    	    				<tr>
+	    	    					<td>
+	    	    						<a class="cut" title="Remove Item">-</a>
+	    	    						<span contenteditable></span>
+	    	    					</td>
+	    	    					<td>
+	    	    						<span contenteditable></span>
+	    	    					</td>
+	    	    					<td>
+	    	    						<span data-prefix>&#8377;</span>
+	    	    						<span contenteditable>100</span>
+	    	    					</td>
+	    	    					<td>
+	    	    						<span contenteditable>1</span>
+	    	    					</td>
+	    	    					<td>
+	    	    						<span data-prefix>&#8377;</span><span>0.00</span>
+	    	    					</td>
+	    	    				</tr>
+	    	    			</tbody>
+	    	    		</table>
+
+	    	    		<!-- Balance and advance -->
+	    	    		<a class="add noprint" title="Add Item">+</a>
+	    	    		<div class="right_tax">
+	    	    			<table class="balance" id="balance">
+	    	    				<tbody>
+	    	    					<tr>
+	    	    						<th class="bold">
+	    	    							<span class="subtotal" id="subtotal">Subtotal</span>
+	    	    						</th>
+	    	    						<td><span>&#8377;</span><span>0.00</span></td>
+	    	    					</tr>
+	    	    					<tr>
+	    	    						<th class="bold">
+	    	    							<span class="tax" id="tax">GST&nbsp;</span>
+	    	    							<span contenteditable="">18</span>%
+	    	    						</th>
+	    	    						<td><span>&#8377;</span><span>0.00</span></td>
+	    	    					</tr>
+	    	    					<tr>
+	    	    						<th class="bold">
+	    	    							<span class="advance" id="advance">Advance</span>
+	    	    						</th>
+	    	    						<td><span data-prefix>&#8377;</span> <span contenteditable>0.00</span></td>
+	    	    					</tr>
+	    	    					<tr>
+	    	    						<th class="bold">
+	    	    							<span class="total" id="total">Total</span>
+	    	    						</th>
+	    	    						<td>
+	    	    							<span>&#8377; </span><span>0.00</span>
+	    	    						</td>
+	    	    					</tr>
+	    	    				</tbody>
+	    	    			</table>
+	    	    		</div>
+	    	    	</div>
+	    	    </article>
+				<aside class="central_btn">
+					<button onclick="myFunction()" style="cursor:pointer"><i class="fa fa-print" aria-hidden="true"></i> Print
+						Document</button>
+					<button id="cmd"><i class="fa fa-file-pdf-o" aria-hidden="true"></i> Save PDF</button>
+					<button class="rset" onClick="window.location.reload()">Reset</button>
+				</aside>
+				<!-- Recipents Signs -->
+				<div class="Signature">
+					<ul>
+						<li>Client Signature</li>
+						<li>Owner Signature</li>
+					</ul>
+				</div>
+	    </div>
+	</div>
+</div>
+
+	  <!-- Aditional JS for Date  -->
+	  <script src=""></script>
+	  <script src="../Craft-final/Additional/stock-js/invoice.js"></script>
+
+</body>
+</html>
